@@ -1,0 +1,1 @@
+bætti við í tjörninna og bryggjuna og reyndi að setja upp timer 2.12.16
